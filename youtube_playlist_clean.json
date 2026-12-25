@@ -172,5 +172,14 @@
     "thumbnail": "",
     "tags": [],
     "privacyStatus": "public"
+  },
+  {
+    "videoId": "IYoWu6GymMs",
+    "title": "Private video",
+    "publishedAt": "2026-12-25T16:07:39Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
