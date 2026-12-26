@@ -37,5 +37,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "UgcRsIfMsoI",
+    "title": "Private video",
+    "publishedAt": "2026-12-26T20:13:25Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
