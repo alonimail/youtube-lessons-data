@@ -50,5 +50,23 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "X7OAkr6EDMs",
+    "title": "Private video",
+    "publishedAt": "2026-12-26T21:59:15Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
+  },
+  {
+    "videoId": "X7OAkr6EDMs",
+    "title": "Private video",
+    "publishedAt": "2026-12-26T21:59:29Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
