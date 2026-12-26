@@ -24,5 +24,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "oh1_x4Wh8ZY",
+    "title": "Private video",
+    "publishedAt": "2026-12-26T16:35:48Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
