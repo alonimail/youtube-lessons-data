@@ -88,5 +88,14 @@
       "#פרשת_ויחי"
     ],
     "privacyStatus": "public"
+  },
+  {
+    "videoId": "uYmi2J-Lyn0",
+    "title": "Private video",
+    "publishedAt": "2026-12-27T00:25:37Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
