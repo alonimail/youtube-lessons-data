@@ -150,5 +150,14 @@
     "thumbnail": "",
     "tags": [],
     "privacyStatus": "public"
+  },
+  {
+    "videoId": "qPODLVZHl-8",
+    "title": "Private video",
+    "publishedAt": "2026-12-29T23:09:27Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
