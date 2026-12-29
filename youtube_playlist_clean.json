@@ -36,7 +36,7 @@
       "#פרשת_ויחי"
     ],
     "privacyStatus": "public",
-    "viewCount": "28"
+    "viewCount": "29"
   },
   {
     "videoId": "ZgHJFElzQpw",
@@ -88,7 +88,7 @@
       "#פרשת_שמות"
     ],
     "privacyStatus": "public",
-    "viewCount": "38"
+    "viewCount": "40"
   },
   {
     "videoId": "L7vlr8BsdZ4",
@@ -120,6 +120,15 @@
     "videoId": "KMpwTxeSvXE",
     "title": "Private video",
     "publishedAt": "2026-12-29T17:03:51Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
+  },
+  {
+    "videoId": "GRmi5t29F-U",
+    "title": "Private video",
+    "publishedAt": "2026-12-29T18:43:04Z",
     "description": "This video is private.",
     "thumbnail": "",
     "tags": [],
