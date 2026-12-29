@@ -141,5 +141,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "2"
+  },
+  {
+    "videoId": "tzVCiiINWD8",
+    "title": "Private video",
+    "publishedAt": "2026-12-29T22:41:45Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
