@@ -232,5 +232,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "c59QVcaTaRI",
+    "title": "Private video",
+    "publishedAt": "2026-12-30T22:34:39Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
