@@ -10,7 +10,7 @@
       "#פרשת_שמות"
     ],
     "privacyStatus": "public",
-    "viewCount": "95"
+    "viewCount": "97"
   },
   {
     "videoId": "IYoWu6GymMs",
@@ -23,7 +23,7 @@
       "#פרשת_שמות"
     ],
     "privacyStatus": "public",
-    "viewCount": "110"
+    "viewCount": "111"
   },
   {
     "videoId": "AHx00gpMH6k",
@@ -62,7 +62,7 @@
       "#פרשת_שמות"
     ],
     "privacyStatus": "public",
-    "viewCount": "25"
+    "viewCount": "26"
   },
   {
     "videoId": "uYmi2J-Lyn0",
@@ -180,5 +180,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "PgLvWt7YebM",
+    "title": "Private video",
+    "publishedAt": "2026-12-30T12:34:38Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
