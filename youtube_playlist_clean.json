@@ -263,5 +263,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "9tieU59u-Rg",
+    "title": "Private video",
+    "publishedAt": "2026-12-31T08:12:40Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
