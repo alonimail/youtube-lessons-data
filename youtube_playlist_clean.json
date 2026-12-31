@@ -201,7 +201,7 @@
       "#פרשת_שמות"
     ],
     "privacyStatus": "public",
-    "viewCount": "7"
+    "viewCount": "6"
   },
   {
     "videoId": "FpNRO2vd4y0",
@@ -246,6 +246,15 @@
     "videoId": "xSBFq0BwaCQ",
     "title": "Private video",
     "publishedAt": "2026-12-31T07:01:13Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
+  },
+  {
+    "videoId": "gfqSq8Nl-O4",
+    "title": "Private video",
+    "publishedAt": "2026-12-31T07:26:35Z",
     "description": "This video is private.",
     "thumbnail": "",
     "tags": [],
