@@ -320,5 +320,14 @@
     "thumbnail": "",
     "tags": [],
     "privacyStatus": "public"
+  },
+  {
+    "videoId": "hQ0NQkRTHPE",
+    "title": "Private video",
+    "publishedAt": "2026-12-31T21:14:10Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
