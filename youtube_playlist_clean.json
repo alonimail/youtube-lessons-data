@@ -359,5 +359,14 @@
     ],
     "privacyStatus": "public",
     "viewCount": "0"
+  },
+  {
+    "videoId": "rNs_eU-j5l0",
+    "title": "Private video",
+    "publishedAt": "2027-01-01T00:51:21Z",
+    "description": "This video is private.",
+    "thumbnail": "",
+    "tags": [],
+    "privacyStatus": "public"
   }
 ]
